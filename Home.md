@@ -40,5 +40,5 @@ The software was developed for free during 2020 lockdown, taking about 100 hours
 # Issues
 Please report issues via the [issue](https://github.com/ColinRobbins/scm-helper/issues) page
 
-## Author
+# Author
 * [ColinRobbins](https://github.com/ColinRobbins)
