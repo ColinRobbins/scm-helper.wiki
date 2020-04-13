@@ -18,7 +18,9 @@ Welcome the the Swim Club Manager](https://www.swimclubmanager.co.uk/) helper ap
 
 # Installation
 The recommended option is to use:
+
 ```pip3 install scm-helper```
+
 To use this you will need to have installed python3.
 
 More details for [Windows](Windows).
