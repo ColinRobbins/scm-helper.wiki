@@ -33,7 +33,7 @@ from a Linux shell, or Windows PowerShell.
 
 For a full list of options, see command line [options](cli).
 
-On Windows, if no options are specified, a [GUI](gui) will be started.  Not all features are available from the GUI. 
+On Windows, if no options are specified, a [GUI](windows-gui) will be started.  Not all features are available from the GUI. 
 
 If you installed the Windows executable, simply double click for the GUI.
 
