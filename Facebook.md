@@ -1,5 +1,9 @@
 This feature is experimental.  Improvements are planned.
 
+This feature compares the members of a private Facebook group with the data in SCM.
+It reports on members of the Facebook group that are not club members, or associated with club members (e.g., parent).
+See [facebook](Facebook) for details of the configuration requirements.
+
 # File interface
 There is a file based interface, in which you download the Facebook page to a file.
 The file is then processed.  To use this mode use need to use a web browser.
