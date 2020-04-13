@@ -11,3 +11,8 @@ To use the source distribution first download and install [Python](https://www.p
 Then either:
 * use git to clone this repo, and run `py setup.py`, or
 * `pip3 install scm-helper`
+
+# Updates
+To get the lastest software use either:
+* `git pull` and re-run `py setup.py`, or
+* `pip3 install scm-helper --upgrade`
