@@ -1,7 +1,7 @@
 
 # Executable
 A self contained executable can be downloaded from HERE.
-Simple download and double-click to run.
+Simply download and double-click to run.
 
 Many will be rightly concerned about downloading an executable from an Internet source.
 Your alternative is to download the python source...
