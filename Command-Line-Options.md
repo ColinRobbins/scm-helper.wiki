@@ -10,12 +10,12 @@ Where...
   
 * **--analyse <date>**
 
-  Run analysis on archive instead of contacting SCM.   Specify the ``date` of the backup in `yyyy-mm-dd`` format.  e.g., `2020-04-07`.
-  Also use to specify which archive to use  on ``--restore`` options.
+  Run analysis on archive instead of contacting SCM.   Specify the `date` of the backup in `yyyy-mm-dd` format.  e.g., `2020-04-07`.
+  Also use to specify which archive to use  on `--restore`  options.
    
 * **--backup**
    
-  Create an encrypted backup of SCM.  The encrypted files are stored in the ```backups`` folder.
+  Create an encrypted backup of SCM.  The encrypted files are stored in the `backups` folder.
 
 * **--coaches**
 
