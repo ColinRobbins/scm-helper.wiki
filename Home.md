@@ -23,7 +23,7 @@ The recommended option is to use:
 
 To use this you will need to have installed python3.
 
-More details for [Windows](Windows-Installation).
+More details for [Windows](Windows-Installation), including an option to download a self-contained `.exe` file.
 
 # Configuration
 The tool has extensive [configuration](Configuration) options, via the file ```config.yaml``` created on first used.
