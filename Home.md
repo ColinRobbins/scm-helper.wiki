@@ -1,4 +1,4 @@
-Welcome the the Swim Club Manager](https://www.swimclubmanager.co.uk/) helper application.
+Welcome the the [Swim Club Manager](https://www.swimclubmanager.co.uk/) helper application.
 
 # Features
 
