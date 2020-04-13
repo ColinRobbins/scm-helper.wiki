@@ -44,10 +44,12 @@ On Windows, if no options are specified, a [GUI](windows-gui) will be started.  
 ## First use
 On first use, a folder `scm-helper` will be created in the users home directory.   This will be populated with a default [configuration](configuration) file.
 
-## API Key
-You will also be asked for asked for an [API key](https://help.swimclubmanager.co.uk/portal/kb/articles/api-documentation) from Swim Club Manager, which can be found in the `Setup > Club > Club Details` menu.
+### API Key
+First time, you will also be asked for asked for an [API key](https://help.swimclubmanager.co.uk/portal/kb/articles/api-documentation) from Swim Club Manager, which can be found in the `Setup > Club > Club Details` menu.
+### Password
 You will also be asked for a password.
 This password is used to encrypt the API Key (and also any backups).   This should be a unique password for this tool, and not on you use anywhere else (for example to logon to SCM).
+If you forget this password see [recovery](Password-Recovery) options.  **NOTE** - if you forget the password, you will not be able to access the backup files.
 
 ## Exceptions
 SCM-Helper can report lots of errors.  
