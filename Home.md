@@ -33,7 +33,7 @@ To use the tools run
 ```scm```
 from a Linux shell, or Windows PowerShell.
 
-For a full list of options, see command line [options](command-line-interface).
+For a full list of options, see command line [options](command-line-options).
 
 On Windows, if no options are specified, a [GUI](windows-gui) will be started.  Not all features are available from the GUI. 
 
