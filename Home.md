@@ -3,7 +3,7 @@ Welcome the the SCM Helper application.
 # Features
 
 * Works on Windows or Linux
-* Window GUI
+* Windows GUI
 * Backup and Restore SCM data
 * Verification of member detail
 * Check session and group consistency
