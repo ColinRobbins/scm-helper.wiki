@@ -27,6 +27,7 @@ More details for [Windows](Windows).
 To use the tools run
 ```scm```
 from a Linux shell, or Windows PowerShell.
+
 For a full list of options, see command line [options](cli).
 
 On Windows, if no options are specified, a [GUI](gui) will be started.  Not all features are available from the GUI. 
