@@ -1,3 +1,4 @@
+# Swim Club Manager Helper
 Welcome the the [Swim Club Manager](https://www.swimclubmanager.co.uk/) helper application.
 
 # Features
