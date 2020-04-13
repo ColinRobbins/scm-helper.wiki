@@ -34,6 +34,11 @@ On Windows, if no options are specified, a [GUI](gui) will be started.  Not all 
 
 If you installed the Windows executable, simply double click for the GUI.
 
+## API Key
+The first time you run `scm` you will be asked for an [API key](https://help.swimclubmanager.co.uk/portal/kb/articles/api-documentation) from Swim Club Manager, which can be found in the "Setup > Club > Club Details" menu.
+You will also be asked for a password.
+This password is used to encrypt the API Key (and also any backups).   This should be a unique password for this tool, and not on you use anywhere else (for example to logon to SCM)
+
 # Donations.
 The software was developed for free during 2020 lockdown, taking about 100 hours work.  If you find the software useful, please consider making a [donation](https://uk.virginmoneygiving.com/NottinghamLeander) to support the NHS Covid 19 appeal.
 
