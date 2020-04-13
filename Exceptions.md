@@ -10,5 +10,7 @@ Some issues you detect will be temporary.  To prevent the tools from keep repeat
 * API: two groups OK
 * API: no groups OK
 
+To make this temporary, append a date. e.g., `API: no email OK (01/07/2020)`, and reporting will restart after the given date.
+
 ## Configuration
 You can also ignore issues via the [configuration](configuration) file.
