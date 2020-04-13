@@ -3,18 +3,18 @@ Welcome the the [Swim Club Manager](https://www.swimclubmanager.co.uk/) helper a
 # Features
 
 * Works on Windows or Linux
-* Windows GUI
-* Backup and Restore SCM data
+* [Windows GUI](Windows-gui)
+* [Backup and Restore](Backup-and-Restore) of SCM data
 * Verification of member detail
 * Check session and group consistency
-* Check consistency of Swim England registrations with SE file
-* Check [facebook](Facebook) group members are club members
-* Automatic fixing of some errors
-* Generation of email lists based on group/class/gender/age
+* Check consistency of [Swim England](Swim-England) registrations with SE file
+* Check [Facebook](Facebook) group members are club members
+* Automatic [fixing](Fixing) of some errors
+* Generation of [email lists](Email-lists) based on group/class/gender/age
 * Report on DBS and Safeguarding issue
 * Report on swimmers not attending
 * Report on swimmers whose confirmation of details has expired
-* Fully configurable (without programming skills)
+* Fully [configurable](Configuration) (without programming skills)
 
 # Installation
 The recommended option is to use:
@@ -35,12 +35,15 @@ from a Linux shell, or Windows PowerShell.
 
 For a full list of options, see command line [options](command-line-options).
 
+If you installed the Windows executable, simply double click for the GUI.
+### Windows
 On Windows, if no options are specified, a [GUI](windows-gui) will be started.  Not all features are available from the GUI. 
 
-If you installed the Windows executable, simply double click for the GUI.
+## First use
+On first use, a folder `scm-helper` will be created in the users home directory.   This will be populated with a default [configuration](configuration) file.
 
 ## API Key
-The first time you run `scm` you will be asked for an [API key](https://help.swimclubmanager.co.uk/portal/kb/articles/api-documentation) from Swim Club Manager, which can be found in the `Setup > Club > Club Details` menu.
+You will also be asked for asked for an [API key](https://help.swimclubmanager.co.uk/portal/kb/articles/api-documentation) from Swim Club Manager, which can be found in the `Setup > Club > Club Details` menu.
 You will also be asked for a password.
 This password is used to encrypt the API Key (and also any backups).   This should be a unique password for this tool, and not on you use anywhere else (for example to logon to SCM).
 
