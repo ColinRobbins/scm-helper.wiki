@@ -25,6 +25,8 @@ To use this you will need to have installed python3.
 
 More details for [Windows](Windows-Installation), including an option to download a self-contained `.exe` file.
 
+If you are running linux, I'm going to assume you know about `git` and `pip3`, so you are on your own installing.
+
 # Configuration
 The tool has extensive [configuration](Configuration) options, via the file ```config.yaml``` created on first used.
 
