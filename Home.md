@@ -1,4 +1,4 @@
-Documentation will appear here.
+Welcome the the SCM Helper application.
 
 # Features
 
