@@ -34,3 +34,11 @@ On Windows, if no options are specified, a [GUI](gui) will be started.  Not all 
 
 If you installed the Windows executable, simply double click for the GUI.
 
+# Donations.
+The software was developed for free during 2020 lockdown, taking about 100 hours work.  If you find the software useful, please consider making a [donation](https://uk.virginmoneygiving.com/NottinghamLeander) to support the NHS Covid 19 appeal.
+
+# Issues
+Please report issues via the [issue](https://github.com/ColinRobbins/scm-helper/issues) page
+
+## Author
+* [ColinRobbins](https://github.com/ColinRobbins)
