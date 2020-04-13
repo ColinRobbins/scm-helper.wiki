@@ -24,7 +24,7 @@ To use this you will need to have installed python3.
 More details for [Windows](Windows).
 
 # Configuration
-The tool has extensive [configuration](Configuration) options.
+The tool has extensive [configuration](Configuration) options, via the file ```config.yaml``` created on first used.
 
 # Using SCM
 To use the tools run
