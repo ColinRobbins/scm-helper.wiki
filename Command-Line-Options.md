@@ -83,7 +83,7 @@ Where...
 
   Restore an entity of <type> from backup.   You will be asked for the name of the entry, and to confirm the restore.
   You need to specify a backup file with `--archive` as well.
-  e.g., `scm -- restore member --archive 2020-03-14`
+  e.g., `scm --restore member --archive 2020-03-14`
 
 * **--verify <date>**
 
