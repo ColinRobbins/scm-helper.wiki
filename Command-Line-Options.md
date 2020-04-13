@@ -16,7 +16,7 @@ Where...
    
   Create an encrypted backup of SCM.  The encrypted files are stored in the ```backups`` folder.
 
-* **--coaches*
+* **--coaches**
 
   A simple report on the coaches for each session.
   
