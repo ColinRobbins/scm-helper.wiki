@@ -23,6 +23,9 @@ To use this you will need to have installed python3.
 
 More details for [Windows](Windows).
 
+# Configuration
+The tool has extensive [configuration](Configuration) options.
+
 # Using SCM
 To use the tools run
 ```scm```
@@ -37,7 +40,11 @@ If you installed the Windows executable, simply double click for the GUI.
 ## API Key
 The first time you run `scm` you will be asked for an [API key](https://help.swimclubmanager.co.uk/portal/kb/articles/api-documentation) from Swim Club Manager, which can be found in the "Setup > Club > Club Details" menu.
 You will also be asked for a password.
-This password is used to encrypt the API Key (and also any backups).   This should be a unique password for this tool, and not on you use anywhere else (for example to logon to SCM)
+This password is used to encrypt the API Key (and also any backups).   This should be a unique password for this tool, and not on you use anywhere else (for example to logon to SCM).
+
+## Exceptions
+SCM-Helper can report lots of errors.  
+See the [options](Exception) for handling / ignoring exceptions.
 
 # Donations.
 The software was developed for free during 2020 lockdown, taking about 100 hours work.  If you find the software useful, please consider making a [donation](https://uk.virginmoneygiving.com/NottinghamLeander) to support the NHS Covid 19 appeal.
