@@ -4,6 +4,7 @@ scm <options>
 ```
 Where...
 * **-h**
+* **--help**
 
   Print a help message
   
@@ -93,7 +94,7 @@ Where...
 
   Send the output via email, as per configuration.   Can specify who to with `--to`
   
-* **--to <email>
+* **--to <email>**
 
   The email address(es) to send the email to.
   For multiple recipients, separate them with a ';'.  No spaces.
