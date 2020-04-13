@@ -1,0 +1,14 @@
+Some issues you detect will be temporary.  To prevent the tools from keep repeating them add one of the following to the Notes field in the user entry in SCM:
+* API: Coach no DBS OK
+* API: Coach no Safeguard OK
+* API: Coach no sessions
+* API: Coach permission OK
+* API: no email OK
+* API: different email OK
+* API: non swimming master
+* API: no sessions OK
+* API: two groups OK
+* API: no groups OK
+
+## Configuration
+You can also ignore issues via the [configuration](configuration) file.
