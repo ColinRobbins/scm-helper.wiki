@@ -15,7 +15,7 @@ Where...
    
 * **--backup**
    
-  Create an encrypted backup of SCM.  The encrypted files are stored in the `backups` folder.
+  Create an encrypted [backup](Backup and Restore) of SCM.  The encrypted files are stored in the `backups` folder.
 
 * **--coaches**
 
@@ -27,7 +27,7 @@ Where...
 
 * **--csv <csv>**
 
-  Read a CSV file, and compare the content with SCM.  Main use case is to compare a download of club membership records from Swim England with SCM.   You will need to edit the [configuration](docs/configuration.md) file to specify the CSV contents and checks required.
+  Read a CSV file, and compare the content with SCM.  Main use case is to compare a download of club membership records from Swim England with SCM.   You will need to edit the [configuration](configuration) file to specify the CSV contents and checks required.  See [Swim England](Swim England) for more details
 
 * **--dump <type>**
 
@@ -40,12 +40,12 @@ Where...
 
 * **--facebook**
 
-  Check Facebook group members are club members.   This is a bit tricky to set up - see [Facebook](Facebook).
+  Check [Facebook](Facebook) group members are club members.   This is a bit tricky to set up - see [Facebook](Facebook).
 
 * **-f**
 * **-fix**
 
-  Some errors can be automatically fixed.   Run `scm --fix` to fix them - you will be prompted to confirm each fix.
+  Some errors can be automatically fixed.   Run `scm --fix` to fix them - you will be prompted to confirm each fix.  See [fixing](Fixing) for more details
 
 * **--format <CSV or JSON>**
 
@@ -55,7 +55,7 @@ Where...
 * **-l**
 * **-lists**
 
-  Creates a set of email lists in SCM, based on the search configuration defined in [configuration](docs/configuration.md).
+  Creates a set of email lists in SCM, based on the search configuration defined in [configuration](docs/configuration.md).  See [email lists](Email-Lists) for more details
 
 * **-m**
 * **--member**
@@ -84,6 +84,7 @@ Where...
   Restore an entity of <type> from backup.   You will be asked for the name of the entry, and to confirm the restore.
   You need to specify a backup file with `--archive` as well.
   e.g., `scm --restore member --archive 2020-03-14`
+  See [Backup and Restore](Backup and Restore) for more details
 
 * **--verify <date>**
 
