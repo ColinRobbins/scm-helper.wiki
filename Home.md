@@ -33,7 +33,3 @@ On Windows, if no options are specified, a [GUI](gui) will be started.  Not all 
 
 If you installed the Windows executable, simply double click for the GUI.
 
-## Facebook
-This feature compares the members of a private Facebook group with the data in SCM.
-It reports on members of the Facebook group that are not club members, or associated with club members (e.g., parent).
-See [facebook](Facebook) for details of the configuration requirements.
