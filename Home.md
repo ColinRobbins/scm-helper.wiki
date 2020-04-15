@@ -11,7 +11,7 @@ Welcome the the [Swim Club Manager](https://www.swimclubmanager.co.uk/) helper a
 * Check consistency of [Swim England](Swim-England) registrations with SE file
 * Check [Facebook](Facebook) group members are club members
 * Automatic [fixing](Fixing) of some errors
-* Generation of [email lists](Email-lists) based on group/class/gender/age
+* Generation of [email lists](Lists) based on group/class/gender/age
 * Report on DBS and Safeguarding issue
 * Report on swimmers not attending
 * Report on swimmers whose confirmation of details has expired
