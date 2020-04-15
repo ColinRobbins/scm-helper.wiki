@@ -1,6 +1,6 @@
 
 
-'''
+```
 lists:
     suffix: " (Generated)"  # Use to identity generated lists
     edit: False             # Allow script to modify generated lists
@@ -17,4 +17,4 @@ lists:
 #            group: "Water Polo"
 #            min_age: 16
 #            gender: "male"
-'''
+```
