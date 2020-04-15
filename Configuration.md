@@ -261,7 +261,7 @@ The `ignore_group` parameter is used to exclude that group from the code.
 
 ## Lists
 
-See [Lists](Lists)
+See [Lists](Email-Lists)
 
 ## Types
 You can configure the checking behaviour on a per type basis (swimmers, parent, volunteer, committee, synchro etc)
