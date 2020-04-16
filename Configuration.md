@@ -146,10 +146,12 @@ groups
     'Membership Only':
         no_sessions: true
     'Senior Development':
-        session: 'Senior Development'
+        sessions: 
+          - 'Senior Development'
         type: swimmer
     'Masters':
-        session: 'Masters'
+        session: 
+          - 'Masters'
         no_session_allowed:
           - 'Life Members and Past Presidents'
           - 'Membership Only'
@@ -190,9 +192,9 @@ Where the paramters are:
 
    If `true` don't check session membership
 
-* `session`
+* `sessions`
 
-   This says which session the group member should belong to.  This is not an **exact** match - the session name must contian this string.   For example, the "Masters" group above, would be allowed in the sessions "Masters", "Seniors and Masters" or "Masters Sprint Session".
+   The member should belong to at least one of these sessions.  This is not an **exact** match - the session name must contian this string.   For example, the "Masters" group above, would be allowed in the sessions "Masters", "Seniors and Masters" or "Masters Sprint Session".
 
 * `type`
 
