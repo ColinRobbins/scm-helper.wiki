@@ -59,3 +59,6 @@ Please report issues via the [issue](https://github.com/ColinRobbins/scm-helper/
 
 # Author
 * [Colin Robbins](https://github.com/ColinRobbins)
+
+# Contributions
+See [contributing](Contributing).
