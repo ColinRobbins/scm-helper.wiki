@@ -13,6 +13,6 @@ Then either:
 * `pip3 install scm-helper`
 
 # Updates
-To get the lastest software use either:
+To get the latest software use either:
 * `git pull` and re-run `py setup.py`, or
 * `pip3 install scm-helper --upgrade`
