@@ -17,3 +17,9 @@ sudo apt-get install python-tk
 ```
 # Running
 Simply type `scm` in a shell.
+
+# Updates
+To get the latest software use either:
+* `pip3 install scm-helper --upgrade`
+or
+* `git pull` and re-run `py setup.py`
