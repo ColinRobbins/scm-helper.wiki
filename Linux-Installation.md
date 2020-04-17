@@ -10,10 +10,10 @@ As an alternative you can also clone this repo, then run
 ```
 python3 setup.py
 ```
-Annoyingly, you might also need the Python `tk-inter` package, even though it's not used on Linux.  Can't quite figure the dependencies to stop it!
+Annoyingly, you might also need the Python `tkinter` package, even though it's not used on Linux.  Can't quite figure the dependencies to stop it!  Also, ``setup.py`` cannot seem to install it.
 Installation is simple...
 ```
-sudo apt-get install python-tk
+sudo apt-get install python3-tk
 ```
 # Running
 Simply type `scm` in a shell.
