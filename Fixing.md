@@ -1,3 +1,5 @@
-todo
+Some issues SCM Helper finds can be fixed automatically.
 
-CLI only
+Run `scm --fix`.
+
+You will be prompted to confirm each proposed fix.
