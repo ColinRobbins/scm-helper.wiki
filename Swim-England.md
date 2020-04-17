@@ -23,7 +23,7 @@ files:
           ignore_group:  # Don't report errors if swimmer is in these groups
             - 'Resignations'
 ```
-# Other users
+# Other uses
 This mechanism can be used to check CSV files from other sources.
 For example, we have a list from our finance secretary of full paid up members.
 I use this feature to check only full paid up members are active in SCM.
