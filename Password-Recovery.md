@@ -1,4 +1,4 @@
-Delete the following:
+If you forget your password, delete the following:
 * config/keyfile.enc
 * config/password.enc
 and rerun `scm`.
