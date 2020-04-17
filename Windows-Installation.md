@@ -17,5 +17,6 @@ Either double click `scm.exe` or type `scm.exe` from `PowerShell`.
 
 # Updates
 To get the latest software use either:
+* download the last `sec.exe`, or
 * `git pull` and re-run `py setup.py`, or
 * `pip3 install scm-helper --upgrade`
