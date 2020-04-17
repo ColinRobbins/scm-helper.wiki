@@ -4,7 +4,7 @@ Welcome the the [Swim Club Manager](https://www.swimclubmanager.co.uk/) helper a
 # Features
 
 * Works on Windows or Linux
-* [Windows GUI](Windows-gui)
+* Windows GUI
 * [Backup and Restore](Backup-and-Restore) of SCM data
 * Verification of member detail
 * Check session and group consistency
