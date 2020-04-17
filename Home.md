@@ -18,15 +18,8 @@ Welcome the the [Swim Club Manager](https://www.swimclubmanager.co.uk/) helper a
 * Fully [configurable](Configuration) (without programming skills)
 
 # Installation
-The recommended option is to use:
 
-```pip3 install scm-helper```
-
-To use this you will need to have installed python3.
-
-More details for [Windows](Windows-Installation), including an option to download a self-contained `.exe` file.
-
-If you are running linux, I'm going to assume you know about `git` and `pip3`, so you are on your own installing.
+See the instructions for installation on [Windows](Windows-Installation) and [linux](Linux-Installation).
 
 # Configuration
 The tool has extensive [configuration](Configuration) options, via the file ```config.yaml``` created on first used.
