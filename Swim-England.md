@@ -1,10 +1,13 @@
-TODO
+SCM Helper can check consistency of Swim England registrations with SCM.  
+
+Export your Swim England data as a CSV file into the SCM-Helper folder in your home directory.
+You will then need to do some configuration, as below.
+Finally run `scm --csv swim_england.csv`, where `swim_england.csv` is the file name.
 
 ## Configuration
 
-File must have a header row.
-The mapping maps this headers to the required fields.
-
+The CSV file must have a header row.
+The mapping maps this headers to the required fields, as per the configuration.
 ```
 files:
     "swim_england.csv":
@@ -20,3 +23,7 @@ files:
           ignore_group:  # Don't report errors if swimmer is in these groups
             - 'Resignations'
 ```
+# Other users
+This mechanism can be used to check CSV files from other sources.
+For example, we have a list from our finance secretary of full paid up members.
+I use this feature to check only full paid up members are active in SCM.
