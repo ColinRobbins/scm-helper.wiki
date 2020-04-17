@@ -12,6 +12,9 @@ Then either:
 * use git to clone this repo, and run `py setup.py`, or
 * `pip3 install scm-helper`
 
+# Run
+Either double click `scm.exe` or type `scm.exe` from `PowerShell`.
+
 # Updates
 To get the latest software use either:
 * `git pull` and re-run `py setup.py`, or
