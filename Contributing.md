@@ -1,5 +1,9 @@
 Contribution to improve the tool are most welcome.
-Please make a `git pull` request.
+
+Please make a `git pull` request on the `dev` branch.
+
+I will not accept pull requests on the `master` branch.
+
 
 # Coding standards
 For simplicity I have inherited the coding standards of [Homeassistant](https://developers.home-assistant.io/docs/development_guidelines/).
