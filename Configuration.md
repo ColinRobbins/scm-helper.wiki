@@ -324,4 +324,4 @@ jobtitle:
 ## Facebook
 See [Facebook](facebook)
 ## Issues
-See [Configuration Issues](Configuration-Issues)
+See [Configuring Issues](Configuring-Issues)
