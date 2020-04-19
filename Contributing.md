@@ -2,7 +2,7 @@ Contribution to improve the tool are most welcome.
 
 Please make a `git pull` request on the `dev` branch.
 
-I will not accept pull requests on the `master` branch.
+I will not accept pull requests on the `master` branch, except very minor bug fixes.
 
 
 # Coding standards
