@@ -25,13 +25,14 @@ See the instructions for installation on [Windows](Windows-Installation) and [li
 The tool has extensive [configuration](Configuration) options, via the file ```config.yaml``` created on first used.
 
 # Using SCM
-To use the tools run
+If you [installed the Windows executable](windows-installation), simply double click for the [Windows GUI](Windows).
+
+To use the command line tools run
 ```scm```
 from a Linux shell, or Windows PowerShell.
 
 For a full list of options, see command line [options](command-line-options).
 
-If you installed the Windows executable, simply double click for the GUI.
 ### Windows
 On Windows, if no options are specified, a [GUI](windows-gui) will be started.  Not all features are available from the GUI. 
 
