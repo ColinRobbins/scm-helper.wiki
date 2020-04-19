@@ -1,4 +1,5 @@
 SCM Helper can be operated via the command line, or via a Windows GUI... 
+
 [[images/windows_main.jpg]]
 
 # First Use
@@ -19,13 +20,13 @@ If fixable errors have been found, they can be fixed by pressing the `fixit` but
 Instead of getting the data live from SCM, you can read from an archive (backup).  This is particularly useful to test the backup files!
 ## Edit
 From here you can 
-* Edit the the configuration.
-* Update email lists.
+* Edit the the [configuration](configuration).
+* Update email [lists](Lists).
 * Fix errors.
 ## Reports
 Four additional reports you can run.
-* Facebook
-* Swim England
+* [Facebook](Facebook)
+* [Swim England](Swim England)
 * Coaches
 * Confirmation Email
 ## About
