@@ -17,10 +17,13 @@ The file is then processed.  To use this mode use need to use a web browser.
 
 Run the report
 
-NB.  Using save page as html DOES NOT work, as it omits the scrolled data.
+_**NB.  Using save page as html DOES NOT work, as it omits the scrolled data.**_
 ## Other browsers
 May be easier, not sure!
 ## Facebook API
 This capability used to be simple, but the Facebook API withdrew the feature in light of the Cambridge Analytica Scandal.  Thanks!
+# Any ideas...
+Any suggestions on how to make this easier most welcome.
+(I don't want to go down the `selenium` route if I can avoid it!)
 
 
