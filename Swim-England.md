@@ -24,7 +24,7 @@ files:
 ```
 # Usage
 ## Windows GUI
-Select the `Analyse Swim England` option for the `Reports` menu
+Select the `Analyse Swim England` option for the `Reports` menu.
 ## Command Line
 ```
 scm --csv swim_england.csv
