@@ -15,12 +15,22 @@ The file is then processed.  To use this mode use need to use a web browser.
 6. Save to a file in the SCM config directory.
 7. Add the filename to `config.yaml` in the Facebook section
 
-Run the report
+_**NB.  Using save page as html DOES NOT work, as it omits the scrolled data.**_
 
-NB.  Using save page as html DOES NOT work, as it omits the scrolled data.
+# Usage
+## Windows GUI
+Select the `Analyse Facebook` option for the `Reports` menu.
+## Command Line
+```
+scm --facebook
+```
+
 ## Other browsers
 May be easier, not sure!
 ## Facebook API
 This capability used to be simple, but the Facebook API withdrew the feature in light of the Cambridge Analytica Scandal.  Thanks!
+# Any ideas...
+Any suggestions on how to make this easier most welcome.
+(I don't want to go down the `selenium` route if I can avoid it!)
 
 
