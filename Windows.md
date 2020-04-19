@@ -22,7 +22,7 @@ Instead of getting the data live from SCM, you can read from an archive (backup)
 From here you can 
 * Edit the the [configuration](configuration).
 * Update email [lists](Lists).
-* Fix errors.
+* [Fix](fixing) issues.
 ## Reports
 Four additional reports you can run.
 * [Facebook](Facebook)
@@ -33,4 +33,4 @@ Four additional reports you can run.
 Menus for:
 * About (shows the version, and config directory)
 * Help
-* License
+* [License](https://github.com/ColinRobbins/scm-helper/blob/master/LICENSE.md)
