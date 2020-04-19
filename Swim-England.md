@@ -22,6 +22,13 @@ files:
           ignore_group:  # Don't report errors if swimmer is in these groups
             - 'Resignations'
 ```
+# Usage
+## Windows GUI
+Select the `Analyse Swim England` option for the `Reports` menu
+## Command Line
+```
+scm --csv swim_england.csv
+```
 # Other uses
 This mechanism can be used to check CSV files from other sources.
 For example, we have a list from our finance secretary of full paid up members.
