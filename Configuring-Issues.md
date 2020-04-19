@@ -142,7 +142,7 @@ Where
     Swimmer not attended a session for given period of time
 * **E_NOT_CONFIRMED** 
 
-    Not confimred
+    Not confirmed
 * **E_NOT_IN_SESSION** 
 
     Member not is any sessions for the group
@@ -193,7 +193,7 @@ Where
     Member not in group required for the type
 * **E_UNKNOWN** 
 
-    Not a swimmers/parent/coach/offical.  Who are they
+    Not a swimmers/parent/coach/official.  Who are they
 * **E_UNUSED_LOGIN** 
 
     Login not used

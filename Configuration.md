@@ -25,14 +25,14 @@ email:
   password: "email.enc"     # This file will be created when needed.
 ```
 
-The parameters should be self explainatary.
+The parameters should be obvious!
 
 ## Swim England
 
 See [Swim England](Swim-England) feature.
 
 ## Swimmers
-This applies to all swimming types:  Swimmers, Water Polo and Syncho.
+This applies to all swimming types:  Swimmers, Water Polo and Synchro.
 Further configuration via the [Types](##Types] configuration.
 
 ```
@@ -43,15 +43,15 @@ swimmers:
         mandatory: True # Must have a parent
         max_age: 17     # Age a parent is mandatory until
     confirmation_difference:
-        verify: False    
+        verify: False
     absence:
         time:  182      # Warn if not seen at swimming for this period of time
 ```
 
-If `confirmation_difference` is set to `True` SCM Helper will look for and difference of more than 3 months in the 
-confiuration confirmation dates fo parents and children.  If there is a difference, it will then check to see of basic details like 
+If `confirmation_difference` is set to `True` SCM Helper will look for and difference of more than 3 months in the
+configuration confirmation dates fo parents and children.  If there is a difference, it will then check to see of basic details like
 email, phone and address are the same.   If they are, it will not print an error.
-If an error is printed it means parent has not confirmed their detials, and they are different to the child.
+If an error is printed it means parent has not confirmed their details, and they are different to the child.
 This prevents this situation where we needlessly hassle parents to confirm details, when the child details are up to date and the same.
 
 ## Parents
@@ -64,7 +64,7 @@ parents:
     login:
         mandatory: True         # must have a login to SCM
 ```
-No explaination needed!
+No explanation needed!
 
 ## Members
 This applies to all club members.
@@ -90,7 +90,7 @@ coaches:
     role:
         mandatory: False # All coaches, must be in a coach role
 ```
-No explaination needed! 
+No explanation needed!
 
 ## Roles
 This relates to Roles configured in SCM.
@@ -131,7 +131,7 @@ The parameters are:
 
 ```
 groups:
-  priority:   
+  priority:
     - 'Water Polo'
     - 'Masters'
 ```
@@ -146,11 +146,11 @@ groups
     'Membership Only':
         no_sessions: true
     'Senior Development':
-        sessions: 
+        sessions:
           - 'Senior Development'
         type: swimmer
     'Masters':
-        session: 
+        session:
           - 'Masters'
         no_session_allowed:
           - 'Life Members and Past Presidents'
@@ -171,7 +171,7 @@ groups
     'Resignations':
         ignore_swimmer: true
 ```
-Where the paramters are:
+Where the parameters are:
 
 * `check_dbs`
 
@@ -194,20 +194,20 @@ Where the paramters are:
 
 * `sessions`
 
-   The member should belong to at least one of these sessions.  This is not an **exact** match - the session name must contian this string.   For example, the "Masters" group above, would be allowed in the sessions "Masters", "Seniors and Masters" or "Masters Sprint Session".
+   The member should belong to at least one of these sessions.  This is not an **exact** match - the session name must contain this string.   For example, the "Masters" group above, would be allowed in the sessions "Masters", "Seniors and Masters" or "Masters Sprint Session".
 
 * `type`
 
    Members of the group, must also have the relevant type set in SCM.
 
 * `unique`
-   If set to `true` the member should be a member of this group only.  
+   If set to `true` the member should be a member of this group only.
 
 ## Sessions
 
 ```
 sessions:
-  absence:  120  # Number of days allowed to miss a sesssion
+  absence:  120  # Number of days allowed to miss a session
   register: 60   # Alert if register not taken for this many days
 ```
 Above should be obvious.
@@ -233,7 +233,7 @@ sessions:
     'Starts and Turns':
         ignore_attendance: True
 ```
-Where the paramters are:
+Where the parameters are:
 * `groups`
 
   A list of groups a member of the session should be in.  They only need to be a member of one.  Not all.
@@ -285,18 +285,18 @@ types:
         groups:
           - "Team Manager"
           - "Club Timekeeper"
-          - "Licensed Officals"
+          - "Licensed Officials"
     committee:
         jobtitle: True              # must have a job title
 ```
-Where the paramters are:
+Where the parameters are:
 * `name`
 
    Is an alternative name to print.
 * `check_se_number`
 
 
-   If `false` the existance of a Swim England numner will not be checked
+   If `false` the existence of a Swim England number will not be checked
 * `parents`
 
     
@@ -311,7 +311,7 @@ Where the paramters are:
     
 * `jobtitle`
 
-   This type must have a `jobtitle` in thier entry.
+   This type must have a `jobtitle` in their entry.
     
 
 Normally, if a job title is given the member should be a volunteer or committee member.

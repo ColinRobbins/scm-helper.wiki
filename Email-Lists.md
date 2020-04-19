@@ -35,7 +35,7 @@ lists
            min_age: 16
            gender: "male"
 ```
-Where the paremeters are as follows.
+Where the parameters are as follows.
 * `group` 
 
    The member should be a member of the specified group.
