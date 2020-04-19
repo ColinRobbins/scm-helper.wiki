@@ -53,7 +53,7 @@ SCM-Helper can report lots of errors.
 See the [options](Exceptions) for handling / ignoring exceptions.
 
 # Donations.
-The software was developed for free during 2020 lockdown, taking about 100 hours work.  If you find the software useful, please consider making a [donation](https://uk.virginmoneygiving.com/NottinghamLeander) to support the NHS Covid 19 appeal.
+The software was developed for free during 2020 lockdown, taking over 100 hours work.  If you find the software useful, please consider making a [donation](https://uk.virginmoneygiving.com/ColinRobbins) to support the NHS Covid 19 appeal.
 
 # Issues
 Please report issues via the [issue](https://github.com/ColinRobbins/scm-helper/issues) page
