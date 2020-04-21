@@ -7,7 +7,7 @@ See the instructions for installation on [Windows](Windows-Installation) and [li
 # Configuration
 The tool has extensive [configuration](Configuration) options, via the file ```config.yaml``` created on first used.
 
-# Using SCM
+# Using SCM Helper
 If you [installed the Windows executable](windows-installation), simply double click for the [Windows GUI](Windows).
 
 To use the command line tools run
