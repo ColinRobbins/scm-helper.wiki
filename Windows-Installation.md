@@ -1,23 +1,28 @@
 
 # Executable
-A self contained executable can be downloaded from HERE.
-Simply download the `zip` files, unpack the `scm.exe` file.  Double-click `scm.exe` to run.
+A self contained executable can be [Downloaded](https://github.com/ColinRobbins/scm-helper/raw/master/download/scm.zip)
+Simply download the `zip` file, unpack the `scm.exe` file.  Double-click `scm.exe` to run.
+# Run
+Either double click `scm.exe` or type `scm.exe` from `PowerShell` to [use it](Windows).
 
+# Source
 Many will be rightly concerned about downloading an executable from an Internet source.
 Your alternative is to download the python source...
 
-# Python
 To use the source distribution first download and install [Python](https://www.python.org/downloads/windows/).
 Then either:
 * use git to clone this repo, and run `py setup.py`, or
 * `pip3 install scm-helper`
 
-# Run
-Either double click `scm.exe` or type `scm.exe` from `PowerShell` to [use it](Windows).
+## Run
+```
+py setup.py install
+scm
+```
 
 
 # Updates
-To get the latest software use either:
-* download the last `scm.exe`, or
-* `git pull` and re-run `py setup.py`, or
+To get the latest software, depending on how you got the software use either:
+* download the latest `scm.zip`, or
+* `git pull` and re-run `py setup.py install`, or
 * `pip3 install scm-helper --upgrade`
