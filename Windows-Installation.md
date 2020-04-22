@@ -2,7 +2,7 @@
 # Executable
 A self contained executable can be [Downloaded](https://github.com/ColinRobbins/scm-helper/raw/master/download/scm.zip)
 Simply download the `zip` file, unpack the `scm.exe` file.  Double-click `scm.exe` to run.
-# Run
+## Run
 Either double click `scm.exe` or type `scm.exe` from `PowerShell` to [use it](Windows).
 
 # Source
