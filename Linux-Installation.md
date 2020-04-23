@@ -6,7 +6,7 @@ pip3 install scm-helper
 
 To use this you will need to have installed python3.
 
-As an alternative you can also clone this repo, then run
+As an alternative you can also clone this repo.  If cloning, be sure to clone the **master** branch. Once cloned run 
 ```
 python3 setup.py
 ```
