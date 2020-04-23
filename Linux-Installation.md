@@ -22,4 +22,4 @@ Simply type `scm` in a shell.
 To get the latest software use either:
 * `pip3 install scm-helper --upgrade`
 or
-* `git pull` and re-run `py setup.py`
+* `git pull` and re-run `python setup.py install`
