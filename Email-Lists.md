@@ -58,3 +58,6 @@ Where the parameters are as follows.
 * `min_age_eoy`, `max_age_eoy`
 
    Minimum and maximum age at the end of the year (Dec 31).
+
+# Keep lists up to date
+To keep lists up to date, the command line version of SCM Helper can be run from the Windows Scheduler.
