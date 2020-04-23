@@ -45,4 +45,4 @@ Please report issues via the [issue](https://github.com/ColinRobbins/scm-helper/
 * [Colin Robbins](https://github.com/ColinRobbins)
 
 # Contributions
-See [contributing](Contributing).
+See [contributing](https://github.com/ColinRobbins/scm-helper/blob/master/CONTRIBUTING.md).
