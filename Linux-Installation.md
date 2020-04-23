@@ -8,7 +8,7 @@ To use this you will need to have installed python3.
 
 As an alternative you can also clone this repo.  If cloning, be sure to clone the **master** branch. Once cloned run 
 ```
-python3 setup.py
+python3 setup.py install
 ```
 Annoyingly, you might also need the Python `tkinter` package, even though it's not used on Linux.  Can't quite figure the dependencies to stop it!  Also, ``setup.py`` cannot seem to install it.
 Installation is simple...
