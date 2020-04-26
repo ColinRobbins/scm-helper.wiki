@@ -2,7 +2,7 @@
 Welcome the the [Swim Club Manager](https://www.swimclubmanager.co.uk/) helper application.
 # Installation
 
-See the instructions for installation on [Windows](Windows-Installation), [linux](Linux-Installation) and [Apple Mac](MacOS Installation).
+See the instructions for installation on [Windows](Windows-Installation), [linux](Linux-Installation) and [Apple Mac](MacOS-Installation).
 
 # Configuration
 The tool has extensive [configuration](Configuration) options, via the file ```config.yaml``` created on first used.
