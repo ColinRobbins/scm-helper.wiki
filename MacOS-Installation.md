@@ -4,6 +4,8 @@ In theory it is possible to run on an Apple MAC.
 
 1. Install [Python 3](https://www.python.org/downloads/).
 
+If during the Python install, you are given an option about `tk/tcl`, select the option, you’ll need it!
+
 2. Open a terminal Windows and type
 ```
 pip3 install scm-helper
