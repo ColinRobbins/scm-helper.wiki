@@ -24,6 +24,6 @@ python
 >>> main.gui()
 ```
 The GUI should now appear.
-# without the terminal Window.
+# Without the terminal Window.
 It looks like it will all run without the terminal window too.
 You’ll need to follow [these](https://docs.python.org/3/using/mac.html) instructions.
