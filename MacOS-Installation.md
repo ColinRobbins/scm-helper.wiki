@@ -19,7 +19,7 @@ The GUI is a little more tricky.   If someone can confirm the instructions below
 
 You need to run Python from a terminal the type a few commands...
 ```
-Python3 
+python3 
 >>> from scm_helper import main
 >>> main.gui()
 ```
