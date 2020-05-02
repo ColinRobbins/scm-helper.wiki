@@ -323,5 +323,17 @@ jobtitle:
 ```
 ## Facebook
 See [Facebook](facebook)
-## Issues
-See [Configuring Issues](Configuring-Issues)
+## Manage the reporting of issues
+See [Configuring Issue Reporting](Configuring-Reporting-of-Issues)
+
+## Debug
+If having problems, we may ask for more information to trace the problem.  This is achieved via the `debug_level` parameter:
+```
+debug_level: 0
+```
+There the levels are:
+* 0: None
+* 1 / 2: Program errors
+* 3 / 4: Enhance notification of issues
+* 5 / 6: Program tracing
+* 7 / 8 / 9:  Function specific notification
