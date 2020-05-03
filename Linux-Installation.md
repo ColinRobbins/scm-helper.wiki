@@ -1,3 +1,5 @@
+You will need python3, but most Linux distro's now have this.
+
 The recommended option is to use:
 
 ```
@@ -21,5 +23,23 @@ Simply type `scm` in a shell.
 # Updates
 To get the latest software use either:
 * `pip3 install scm-helper --upgrade`
+
+
+## Install via Git
+```
+git clone https://github.com/ColinRobbins/scm-helper.git
+cd scm-helper/
+python3 setup.py install
+```
+Then to run
+```
+scm 
+```
 or
-* `git pull` and re-run `python setup.py install`
+```
+python3 scm.py
+```
+### Updating
+```
+git pull
+```
