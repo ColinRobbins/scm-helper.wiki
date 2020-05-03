@@ -1,31 +1,45 @@
-In theory it is possible to run on an Apple MAC.
+You will need Python 3.  By default a Mac has Python 2, it will not work with Python 2.
 
-**_I don’t have a Mac so have not tried it.  If you succeed, please let me know so I can update theses instructions._**
-
-1. Install [Python 3](https://www.python.org/downloads/).
+Install [Python 3](https://www.python.org/downloads/).
 
 If during the Python install, you are given an option about `tk/tcl`, select the option, you’ll need it!
 
-2. Open a terminal Windows and type
+# Install SCM Helper
+## Install via pip3
+Open a terminal Windows and type
 ```
 pip3 install scm-helper
 ```
 
-3. Run the command line version.
+Run the command line version.
 ```
 scm 
 ```
-
-# The GUI
-The GUI is a little more tricky.   If someone can confirm the instructions below work, I can make modifications to make it easier.
-
-You need to run Python from a terminal the type a few commands...
+## Install via Git
+Open a terminal Windows and type
 ```
-python3 
->>> from scm_helper import main
->>> main.gui()
+git clone https://github.com/ColinRobbins/scm-helper.git
+cd scm-helper/
+python3 setup.py install
 ```
-The GUI should now appear.
-# Without the terminal Window.
+Then to run
+```
+scm 
+```
+or
+```
+python3 scm.py
+```
+# Updating
+Either
+```
+pip3 install scm-helper update
+```
+or
+```
+git pull
+```
+depending on how you installed it.
+# Running without the terminal Window.
 It looks like it will all run without the terminal window too.
 You’ll need to follow [these](https://docs.python.org/3/using/mac.html) instructions.
