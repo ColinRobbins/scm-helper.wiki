@@ -33,7 +33,7 @@ python3 scm.py
 # Updating
 Either
 ```
-pip3 install scm-helper update
+pip3 install scm-helper --upgrade
 ```
 or
 ```
