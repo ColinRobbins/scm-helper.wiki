@@ -1,21 +1,10 @@
-_**This feature is fiddly to use.**_
 
 This feature compares the members of a private Facebook group with the data in SCM.
 It reports on members of the Facebook group that are not club members, or associated with club members (e.g., parent).
 
-# File interface
-There is a file based interface, in which you download the Facebook page to a file.
-The file is then processed.  To use this mode use need to use a web browser.
-## Google Chrome
-1. Open chrome, and navigate to the Facebook group members page
-2. Scroll down and keep scrolling to you can see all members.
-3. Right click a select “inspect element”
-4. Select the `body` element of the HTML and right click to `copy / copy element`.
-5. Open a file an paste the text in.   It will look a mess, but thats OK!
-6. Save to a file in the SCM config directory.
-7. Add the filename to `config.yaml` in the Facebook section
-
-_**NB.  Using save page as html DOES NOT work, as it omits the scrolled data.**_
+There are two modes of operation:
+* Interactive
+* File Interface
 
 # Usage
 ## Windows GUI
@@ -24,13 +13,47 @@ Select the `Analyse Facebook` option for the `Reports` menu.
 ```
 scm --facebook
 ```
+# Configuration
+## Interactive
+
+To use the Interactive mode you first needs to configure [Selenium](Selenium).
+Then add the following to `config.yaml`:
+
+```
+facebook:
+  groups:
+    - https://www.facebook.com/groups/YourGroupName/
+```
+### Using Interactive Mode
+When you select `Analyse Facebook` a web browser will open up, accessing Facebook.
+SCM-Helper will pop up a message inviting you to login.
+You will need to logon to Facebook in the browser window.
+Once you have logged in, press `Yes` on the SCM-Helper pop-up window.
+SCM-Helper will now control the browser to access the data required.
+
+
+## File interface
+There is a file based interface, in which you download the Facebook page to a file.
+The file is then processed.  To use this mode use need to use a web browser.
+### Google Chrome
+1. Open chrome, and navigate to the Facebook group members page
+2. Scroll down and keep scrolling to you can see all members.
+3. Right click a select “inspect element”
+4. Select the `body` element of the HTML and right click to `copy / copy element`.
+5. Open a file an paste the text in.   It will look a mess, but thats OK!
+6. Save to a file in the SCM config directory.
+7. Add the filename to `config.yaml` in the Facebook section
+
+```
+facebook:
+  files:
+    - downloaded_filename.html
+```
+
+_**NB.  Using save page as html DOES NOT work, as it omits the scrolled data.**_
+
 
 ## Other browsers
 May be easier, not sure!
-## Facebook API
-This capability used to be simple, but the Facebook API withdrew the feature in light of the Cambridge Analytica Scandal.  Thanks!
-# Any ideas...
-Any suggestions on how to make this easier most welcome.
-(I don't want to go down the `selenium` route if I can avoid it!)
 
 

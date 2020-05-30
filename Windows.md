@@ -31,6 +31,8 @@ Four additional reports you can run.
 * [Swim England](Swim-England)
 * Coaches
 * Confirmation Email
+## Records
+Process Club Swimming [Records](Records) and make a web page
 ## About
 Menus for:
 * About (shows the version, and config directory)

@@ -66,14 +66,22 @@ Where...
 
   Include new starters in the report.  These are normally suppressed for 90 days, to allow time for everything to be set up.
 
+* **--newtimes <filename>**
+
+  Load new swim times and compare against [Records](Records).  File should be exported from SCM.
+
 * **--notes**
 
   The tools search the SCM notes field to look for details of any allowable issues for the member.  This option prints out the list of exceptions.  See [exceptions](docs/exceptions.md) for details.
 
 * **-q**
-* **-quiet**
+* **--quiet**
   
   Quiet, will not print commentary on what it is doing - useful if using `scm` in a script
+
+* **--records
+
+  Process swimming [Records]
 
 * **--report <report>**
 
@@ -85,6 +93,10 @@ Where...
   You need to specify a backup file with `--archive` as well.
   e.g., `scm --restore member --archive 2020-03-14`
   See [Backup and Restore](Backup and Restore) for more details
+  
+* **--se 
+
+  Check against Swim England Database online
 
 * **--verify <date>**
 

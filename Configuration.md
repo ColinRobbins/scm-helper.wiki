@@ -323,6 +323,10 @@ jobtitle:
 ```
 ## Facebook
 See [Facebook](facebook)
+
+## Records
+See [Records](Records)
+
 ## Manage the reporting of issues
 See [Configuring Issue Reporting](Configuring-Reporting-of-Issues)
 

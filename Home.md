@@ -2,7 +2,7 @@
 Welcome the the [Swim Club Manager](https://www.swimclubmanager.co.uk/) helper application.
 # Installation
 
-See the instructions for installation on [Windows](Windows-Installation), [linux](Linux-Installation) and [Apple Mac](MacOS-Installation).
+See the instructions for installation on [Windows](Windows-Installation), [Linux](Linux-Installation) and [Apple](Apple-Installation).
 
 # Configuration
 The tool has extensive [configuration](Configuration) options, via the file ```config.yaml``` created on first used.
@@ -17,7 +17,7 @@ from a Linux shell, or Windows PowerShell.
 For a full list of options, see command line [options](command-line-options).
 
 ### Windows
-On Windows, if no options are specified, a [GUI](windows-gui) will be started.  Not all features are available from the GUI. 
+On Windows, if no options are specified, a [GUI](windows-gui) will be started.  Not all features are available from the GUI.
 
 ## First use
 On first use, a folder `scm-helper` will be created in the users home directory.   This will be populated with a default [configuration](configuration) file.
@@ -32,7 +32,7 @@ This password is used to encrypt the API Key (and also any backups).   This shou
 If you forget this password see [recovery](Password-Recovery) options.  **NOTE** - if you forget the password, you will not be able to access backup files.
 
 ## Exceptions
-SCM-Helper can report lots of errors.  
+SCM-Helper can report lots of errors.
 See the [options](Exceptions) for handling / ignoring exceptions.
 
 # Donations.
