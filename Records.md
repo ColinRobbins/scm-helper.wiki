@@ -21,6 +21,7 @@ scm --records --newtimes <filename>
 ```
 Where ``filename``` is a CSV file of swim times exported from SCM.
 
+**CAUTION**:  Do not use excel to adjust or delete any times exported from SCM - excel will round the times to one decimal place.   If you need to edit any times use a text editor.
 
 ## Add Page to SCM
 
@@ -64,7 +65,7 @@ SCM-Helper does not automatically create relay records, you need to manage them 
 What it will do is format the web page.
 * [Example](https://www.leandersc.com/page/masters-relay-records/43351/)
 
-To configure relays yuo need to do two things.
+To configure relays you need to do two things.
 
 1. create `relay_records.csv`
 
