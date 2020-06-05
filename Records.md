@@ -56,7 +56,9 @@ records:
     relay: False
     age_eoy: true   # Calculate age at EOY, not age from SCM export file (where possible)
     verify: true    # Check a club member at time of swim (where possible)
-
+    se_only: flase  # Only use members still in SCM with a Swim England number when processing new times
+    all_ages_u18: false     # Use all ages for 18 and under
+    overall_fastest: false   # Add an overall fastest to the records.
 ```
 Set relay` to `True` if you want SCM to also create a page for Relay Records
 
