@@ -19,7 +19,7 @@ To add new swim times
 ```
 scm --records --newtimes <filename>
 ```
-Where ``filename``` is a CSV file of swim times exported from SCM.
+Where ``filename``` is a CSV file of swim times exported from SCM (Members / Swim Times / Export)
 
 **CAUTION**:  Do not use excel to adjust or delete any times exported from SCM - excel will round the times to one decimal place.   If you need to edit any times use a text editor.
 
