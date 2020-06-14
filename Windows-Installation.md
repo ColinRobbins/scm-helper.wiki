@@ -21,8 +21,7 @@ pip3 install scm-helper
 
 ## Run
 ```
-py setup.py install
-scm
+scm 
 ```
 
 
