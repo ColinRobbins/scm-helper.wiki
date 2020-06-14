@@ -20,6 +20,7 @@ pip3 install scm-helper
 ```
 
 ## Run
+Type the following in `powershell`
 ```
 scm 
 ```
