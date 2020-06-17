@@ -80,7 +80,7 @@ F 100 200m Free 50,swimmer 1,swimmer 2,swimmer 3,swimmer 4,01:53.0,LEN European 
 
 ```
 
-2. Copy `records_header.txt` to `records_header.txt`, and modify the end of the file to the following:
+2. Copy `records_header.txt` to `relay_records_header.txt`, and modify the end of the file to the following:
 
 ```
 <p>Event:
