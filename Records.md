@@ -9,6 +9,8 @@ Then...
 ### GUI
 See the `Records` menu.
 
+You will need to export SwimTimes from SCM (Members / Swim Times / Export), then import the to SCM Helper via the records menu.
+
 
 ### Command line
 To produce the web page HTML file:
