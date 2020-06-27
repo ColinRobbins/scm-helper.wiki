@@ -10,6 +10,8 @@ lists:
     suffix: " (Generated)"  # Use to identity generated lists
     edit: False             # Allow script to modify generated lists
     confirmation: False     # Generate lists of non-confirmed and expired confirmation members
+    conduct:                # Generate a list of members that have not signed the code of conduct
+      - "Code of Conduct Name"
 ```
 The `suffix` is added to each generated list, to distinguish it from lists manually created in SCM.
 
