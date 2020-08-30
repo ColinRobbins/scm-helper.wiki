@@ -216,7 +216,7 @@ sessions:
   register: 60   # Alert if register not taken for this many days
   covid: code_of_conduct
 ```
-Where `code_of_concut` is the Code of Conduct all swimmers must sign prior to being allowed into a session.
+Where `code_of_concdut` is the Code of Conduct all swimmers must sign prior to being allowed into a session.
 
 You can configure the checking behaviour on a per session basis.
 These should be listed in the `session` parameter as follows...
