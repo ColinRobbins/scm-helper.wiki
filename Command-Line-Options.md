@@ -25,6 +25,10 @@ Where...
 
   A report the prints the email address of everyone that has not confirmed their details if SCM (or they have expired)
 
+* **—-covid**
+
+  A report on members in swim sessions and wether they have the required COVID code of conduct.
+
 * **--csv <csv>**
 
   Read a CSV file, and compare the content with SCM.  Main use case is to compare a download of club membership records from Swim England with SCM.   You will need to edit the [configuration](configuration) file to specify the CSV contents and checks required.  See [Swim England](Swim England) for more details
