@@ -46,6 +46,7 @@ swimmers:
         verify: False
     absence:
         time:  182      # Warn if not seen at swimming for this period of time
+    max_sessions: 3     # Maximum number of sessions a swimmer can have
 ```
 
 If `confirmation_difference` is set to `True` SCM Helper will look for and difference of more than 3 months in the
@@ -216,7 +217,7 @@ sessions:
   register: 60   # Alert if register not taken for this many days
   covid: code_of_conduct
 ```
-Where `code_of_concdut` is the Code of Conduct all swimmers must sign prior to being allowed into a session.
+Where `code_of_conduct` is the Code of Conduct all swimmers must sign prior to being allowed into a session.
 
 You can configure the checking behaviour on a per session basis.
 These should be listed in the `session` parameter as follows...
@@ -260,6 +261,7 @@ conduct:
         - "swimmer"
       ignore_group:
         - "Tadpoles"
+      date: yyyy-mm-dd   # code must be signed after this date to be "valid"
 ```
 For each code of conduct, you can configure the type the code should apply to.
 While this is configured in SCM, and is applied automatically, this seems to go wrong if you change the type of entries.
