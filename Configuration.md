@@ -46,7 +46,6 @@ swimmers:
         verify: False
     absence:
         time:  182      # Warn if not seen at swimming for this period of time
-    max_sessions: 3     # Maximum number of sessions a swimmer can have
 ```
 
 If `confirmation_difference` is set to `True` SCM Helper will look for and difference of more than 3 months in the
@@ -150,6 +149,7 @@ groups
         sessions:
           - 'Senior Development'
         type: swimmer
+        max_sessions: 4
     'Masters':
         session:
           - 'Masters'
@@ -159,6 +159,7 @@ groups
         unique: false
         min_age: 17
         type: swimmer
+        max_sessions: 3
     'Life Members and Past Presidents':
         ignore_unknown: true    # Don't raise issue if not a swimmer, parent or coach.
         unique: false
@@ -208,6 +209,10 @@ Where the parameters are:
 * `confirmation`
 
    The value is a date.  Members of this group must have had a confirmation of details after this date.
+
+* `max_sessions`
+
+   The maximum number of sessions a swimmer in the chosen group can have
 
 ## Sessions
 
