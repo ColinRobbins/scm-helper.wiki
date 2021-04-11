@@ -16,7 +16,7 @@ Select the required `reports`.
 
 Select if you want sorted by `error` or `name`.
 
-If fixable errors have been found, they can be [fixed](fixing by pressing the `fixit` button on the main window.
+If fixable errors have been found, they can be [fixed](fixing) by pressing the `fixit` button on the main window.
 # Menus
 ## File
 Instead of getting the data live from SCM, you can read from an archive (backup).  This is particularly useful to test the backup files!
