@@ -16,5 +16,10 @@ API: no email OK (01/07/2020)
 ```
 Reporting will restart after the given date.
 
+For a general exception, preventing all issues for an error add (with an optional date):
+```
+API: Exception
+```
+
 ## Configuration
 You can also ignore issues via the [configuration](Configuring-Issues) file.
