@@ -24,6 +24,24 @@ facebook:
   groups:
     - https://www.facebook.com/groups/YourGroupName/
 ```
+
+## XPATH
+(Requires SCM_HELPER version 1.7.5 or above)
+
+In order to analyse a page, SCM_HELPER needs to know the XPATH to the data elements on a web page.
+Alas, Facebook keep changing this, so it needs to be configured.
+To do so add the following to your config:
+```
+facebook:
+  xpath:
+    prefix: '//*[contains(@id,"mount_0_0")]'
+    suffix: '//div/div/div[2]/div[1]/div/div/div[1]/span/span/span'
+    elements:  "/a"
+    elements2:  "/span"
+```
+DO NOT worry, about not understanding the above - this page will be updated with the latest config needed. 
+If the Facebook interface does not work, come back here and add the latest config from above.
+
 ### Using Interactive Mode
 When you select `Analyse Facebook` a web browser will open up, accessing Facebook.
 SCM-Helper will pop up a message inviting you to login.
