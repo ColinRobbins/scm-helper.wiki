@@ -29,7 +29,7 @@ facebook:
 (Requires SCM_HELPER version 1.7.5 or above)
 
 In order to analyse a page, SCM_HELPER needs to know the XPATH to the data elements on the Facebook web page.
-Facebook occasionally changing this, so it needs to be configured.
+Facebook occasionally change this, so it needs to be configured.
 To do so add the following to your config:
 ```
 facebook:
