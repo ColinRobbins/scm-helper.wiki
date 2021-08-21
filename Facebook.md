@@ -16,7 +16,7 @@ scm --facebook
 # Configuration
 ## Interactive
 
-To use the Interactive mode you first needs to configure [Selenium](Selenium).
+To use the Interactive mode you first need to configure [Selenium](Selenium).
 Then add the following to `config.yaml`:
 
 ```
