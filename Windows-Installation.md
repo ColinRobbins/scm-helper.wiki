@@ -1,6 +1,6 @@
 
 # Executable
-A self contained executable can be [Downloaded](https://github.com/ColinRobbins/scm-helper/raw/master/download/scm.zip)
+A self contained executable can be [Downloaded](https://github.com/ColinRobbins/scm-helper/raw/main/download/scm.zip)
 Simply download the `zip` file, unpack the `scm.exe` file. 
 ## Run
 Double click `scm.exe`. For help using the interface see [Windows](Windows).
