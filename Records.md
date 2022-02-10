@@ -54,15 +54,23 @@ Edit `records\records_header.txt` to alter the page layout.
 
 ## Configuration
 ```
-records:
-    relay: False
-    age_eoy: true   # Calculate age at EOY, not age from SCM export file (where possible)
-    verify: true    # Check a club member at time of swim (where possible)
-    se_only: flase# Only use members still in SCM with a Swim England number when processing new times
-    all_ages_u18: false     # Use all ages for 18 and under
-    overall_fastest: false   # Add an overall fastest to the records.
+recordset:
+    "records":
+      relay: false
+      age_eoy: true   # Calculate age at EOY, not age from SCM export file (where possible)
+      verify: true  # Check a club member at time of swim (where possible)
+      se_only: true  # Only include if valid SE number
+      all_ages_u18: false
+      overall_fastest: false  # include an overall fastest swimmer.
+    "relay_records":
+      relay: true   # Process relay records
+    "club_champs":
+      filter:   # Only include results with the following in the "location"
+        - "Club Champs"
+        - "Club Championship"
+      25m: true     # Inlude 25m races in records
+      open_age: 17  # Just one age group above 17, not masters categories
 ```
-Set relay` to `True` if you want SCM to also create a page for Relay Records
 
 ## Relays
 SCM-Helper does not automatically create relay records, you need to manage them yourself.
