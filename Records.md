@@ -70,6 +70,7 @@ recordset:
         - "Club Championship"
       25m: true     # Inlude 25m races in records
       open_age: 17  # Just one age group above 17, not masters categories
+      ignore_group: "Membership_only"  # Ignore swimmer if they are in this group
 ```
 
 ## Relays
