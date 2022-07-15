@@ -214,6 +214,10 @@ Where the parameters are:
 
    The maximum number of sessions a swimmer in the chosen group can have
 
+* `login`
+
+   Set to true to enforce a login to be assinged to members of the group.
+
 ## Sessions
 
 ```
