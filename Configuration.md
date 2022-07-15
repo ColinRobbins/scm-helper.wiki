@@ -160,6 +160,7 @@ groups
         min_age: 17
         type: swimmer
         max_sessions: 3
+        login: true
     'Life Members and Past Presidents':
         ignore_unknown: true    # Don't raise issue if not a swimmer, parent or coach.
         unique: false
@@ -216,7 +217,7 @@ Where the parameters are:
 
 * `login`
 
-   Set to true to enforce a login to be assinged to members of the group.
+   Set to true to enforce a login to be assigned to members of the group.
 
 ## Sessions
 
