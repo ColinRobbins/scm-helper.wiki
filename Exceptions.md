@@ -1,4 +1,4 @@
-Some issues you detect will be temporary.  To prevent the tools from keep repeating them add one of the following to the Notes field in the user entry in SCM:
+Some issues you detect will be temporary.  To prevent the tools from repeating them add one of the following to the Notes field in the user entry in SCM:
 * API: Coach no DBS OK
 * API: Coach no Safeguard OK
 * API: Coach no sessions
@@ -9,6 +9,7 @@ Some issues you detect will be temporary.  To prevent the tools from keep repeat
 * API: no sessions OK
 * API: two groups OK
 * API: no groups OK
+* API: Allow records
 
 To make this temporary, append a date. e.g., 
 ```
