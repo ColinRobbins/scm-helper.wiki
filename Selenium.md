@@ -1,6 +1,8 @@
 The [Swim-England](Swim-England) and [Facebook](Facebook) feature works by using a Web Browser.
 To do this it uses a tool called _Selenium_.
 
+_**As of 1.9.4 this configuration is no longer needed**_
+
 You will need to configure SCM-Helper to enable it to access your Browser, by adding the following to your `config.yaml` file:
 ```
 selenium:
