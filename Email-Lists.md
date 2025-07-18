@@ -41,6 +41,11 @@ Where the parameters are as follows.
 * `group` 
 
    The member should be a member of the specified group.
+
+* `groups` 
+
+   The member should be a member of one of the specified group.
+
 * `unique`
 
    The member should be a member of the specified group ONLY.   
@@ -48,6 +53,10 @@ Where the parameters are as follows.
 * `type`
 
    The member should be of the specified type
+
+* `types`
+
+   The member should be one of the specified types
 
 * `gender`
 
