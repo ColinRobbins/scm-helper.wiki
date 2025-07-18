@@ -23,4 +23,4 @@ API: Exception
 ```
 
 ## Configuration
-You can also ignore issues via the [configuration](Configuring-Issues) file.
+You can also ignore issues via the [configuration](Configuring-Reporting-of-Issues) file.
