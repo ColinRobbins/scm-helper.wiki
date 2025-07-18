@@ -9,8 +9,6 @@ There are two modes of operation:
 
 # Interactive
 
-To use the Interactive mode you first needs to configure [Selenium].
-
 
 ## Usage
 ### Windows GUI
