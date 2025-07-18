@@ -2,6 +2,8 @@ SCM Helper can backup all the data available via the API.
 
 **NOTE**:  Not all data in SCM is backed up - some things are not available via the API.  But most is.
 
+**RESTORE** is work in progress, see comment below.
+
 # Backup
 Press the `backup` button in the GUI, or run `scm --backup`
 
