@@ -203,6 +203,10 @@ Where the parameters are:
 
    Members of the group, must also have the relevant type set in SCM.
 
+* `types`
+
+   Members of the group, must also have the relevant type set in SCM.
+
 * `unique`
 
    If set to `true` the member should be a member of this group only.
